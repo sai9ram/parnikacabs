@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Sightseeing Tours - Parnika Cabs | Tirupati Temple Tours & Attractions</title>
+<meta name="description" content="Explore Tirupati's sacred temples and attractions with Parnika Cabs. Customized sightseeing tours, expert drivers, comfortable vehicles, and guided packages available 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#1e40af',
+secondary: '#f97316'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+},
+fontFamily: {
+'pacifico': ['Pacifico', 'serif'],
+'inter': ['Inter', 'sans-serif']
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'Inter', sans-serif;
+background-color: #ffffff !important;
+}
+.sightseeing-hero {
+background-image: url('venkateshwara-swamy-face-close-up.webp');
+background-size: cover;
+background-position: center;
+position: relative;
+overflow: hidden;
+}
+.sightseeing-hero::before {
+content: '';
+position: absolute;
+inset: 0;
+background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(15, 23, 42, 0.7));
+z-index: 0;
+}
+.sightseeing-hero > * {
+position: relative;
+z-index: 1;
+}
+.attraction-card {
+transition: all 0.3s ease;
+}
+.attraction-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+.feature-card {
+transition: all 0.3s ease;
+}
+.feature-card:hover {
+transform: translateY(-8px);
+}
+.whatsapp-float {
+position: fixed;
+bottom: 2rem;
+right: 2rem;
+z-index: 1000;
+animation: pulse 2s infinite;
+}
+@keyframes pulse {
+0% { transform: scale(1); }
+50% { transform: scale(1.05); }
+100% { transform: scale(1); }
+}
+.chat-float {
+position: fixed;
+bottom: 2rem;
+right: 6rem;
+z-index: 1000;
+}
+@media (max-width: 768px) {
+.whatsapp-float {
+bottom: 6rem;
+right: 1rem;
+}
+.chat-float {
+bottom: 6rem;
+right: 4.5rem;
+}
+.call-float {
+bottom: 6rem;
+right: 8rem;
+}
+}
+.chat-widget {
+position: fixed;
+bottom: 8rem;
+right: 1rem;
+width: 350px;
+max-width: calc(100vw - 2rem);
+height: 500px;
+max-height: calc(100vh - 10rem);
+background: white;
+border-radius: 20px;
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+z-index: 1000;
+transform: translateY(100%) scale(0.8);
+opacity: 0;
+visibility: hidden;
+transition: all 0.3s ease;
+overflow: hidden;
+}
+.chat-widget.active {
+transform: translateY(0) scale(1);
+opacity: 1;
+visibility: visible;
+}
+.chat-header {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+color: white;
+padding: 1rem;
+display: flex;
+align-items: center;
+justify-content: between;
+}
+.chat-messages {
+height: 350px;
+overflow-y: auto;
+padding: 1rem;
+background: #f8fafc;
+}
+.chat-input-area {
+padding: 1rem;
+border-top: 1px solid #e5e7eb;
+background: white;
+}
+.message {
+margin-bottom: 1rem;
+}
+.message.agent {
+display: flex;
+align-items: flex-start;
+}
+.message.user {
+display: flex;
+align-items: flex-start;
+justify-content: flex-end;
+}
+.message-bubble {
+max-width: 80%;
+padding: 0.75rem 1rem;
+border-radius: 18px;
+font-size: 0.875rem;
+line-height: 1.4;
+}
+.message.agent .message-bubble {
+background: white;
+color: #374151;
+border-bottom-left-radius: 6px;
+box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.message.user .message-bubble {
+background: #1e40af;
+color: white;
+border-bottom-right-radius: 6px;
+}
+.agent-avatar {
+width: 32px;
+height: 32px;
+border-radius: 50%;
+margin-right: 0.5rem;
+flex-shrink: 0;
+}
+.mobile-bottom-nav {
+position: fixed;
+bottom: 0;
+left: 0;
+right: 0;
+background: white;
+border-top: 1px solid #e5e7eb;
+z-index: 50;
+}
+.mobile-nav-item {
+transition: all 0.3s ease;
+}
+.mobile-nav-item.active {
+color: #1e40af;
+}
+.mobile-nav-item.active .nav-icon {
+background-color: #1e40af;
+color: white;
+}
+@media (min-width: 769px) {
+.mobile-bottom-nav {
+display: none;
+}
+}
+.popup-overlay {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: rgba(0, 0, 0, 0.6);
+z-index: 9999;
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+visibility: hidden;
+transition: all 0.3s ease;
+}
+.popup-overlay.active {
+opacity: 1;
+visibility: visible;
+}
+.popup-content {
+background: white;
+max-width: 500px;
+width: 90%;
+max-height: 90vh;
+overflow-y: auto;
+border-radius: 20px !important;
+transform: scale(0.8) translateY(20px);
+transition: all 0.3s ease;
+position: relative;
+scrollbar-width: none;
+}
+.popup-content::-webkit-scrollbar {
+display: none;
+}
+.popup-overlay.active .popup-content {
+transform: scale(1) translateY(0);
+}
+.divine-gradient {
+background: linear-gradient(135deg, #1e40af 0%, #f97316 100%) !important;
+color: #ffffff !important;
+}
+.popup-content {
+color: #111827;
+}
+.mobile-menu button {
+  background-color: #f97316 !important;
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.4), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transform: scale(1);
+  transition: all 0.3s ease;
+  color: #1e40af !important;
+}
+.mobile-menu button:hover {
+  box-shadow: 0 12px 32px rgba(249, 115, 22, 0.5), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+  transform: scale(1.02);
+}
+.price-tag {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+color: white;
+padding: 0.5rem 1rem;
+border-radius: 8px;
+font-weight: 600;
+display: inline-block;
+}
+.duration-badge {
+display: inline-block;
+background: #f97316;
+color: white;
+padding: 0.5rem 1rem;
+border-radius: 20px;
+font-size: 0.875rem;
+font-weight: 600;
+}
+</style>
+<link rel="icon" href="logo.jpeg" type="image/avif">
+<link rel="apple-touch-icon" href="logo.jpeg">
+<meta name="theme-color" content="#1e40af">
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md z-50 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<div class="flex-shrink-0">
+<img src="https://static.readdy.ai/image/818077ef9c911014bae9ea13c42e9810/25106ed40b5035becd46f2027125f886.jpeg"
+alt="Parnika Cabs" class="h-12 w-12 rounded-full object-cover">
+</div>
+</div>
+<div class="hidden md:block">
+<div class="ml-10 flex items-baseline space-x-8">
+<a href="index.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Home</a>
+<a href="about.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">About Us</a>
+<a href="services.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Services</a>
+<a href="vehicles.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Our Vehicles</a>
+<a href="packages.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Packages</a>
+<a href="blog.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Blog</a>
+<a href="contact.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Contact</a>
+</div>
+</div>
+<div class="hidden md:block">
+<a href="book.html" class="bg-secondary text-white px-6 py-2 !rounded-button font-medium hover:bg-orange-600 transition-colors whitespace-nowrap">
+Book Now
+</a>
+</div>
+<div class="md:hidden">
+<button class="mobile-menu-btn text-gray-900 hover:text-secondary">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line ri-lg"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile menu -->
+<div class="mobile-menu hidden md:hidden bg-white border-t">
+<div class="px-2 pt-2 pb-3 space-y-1">
+<a href="index.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Home</a>
+<a href="about.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">About Us</a>
+<a href="services.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Services</a>
+<a href="vehicles.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Our Vehicles</a>
+<a href="packages.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Packages</a>
+<a href="blog.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Blog</a>
+<a href="contact.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Contact</a>
+<a href="book.html" class="w-full text-left bg-secondary text-white px-3 py-2 !rounded-button font-medium mt-4 whitespace-nowrap inline-block">
+Book Now
+</a>
+</div>
+</div>
+</nav>
+
+<!-- Local Sightseeing Hero Section -->
+<section class="sightseeing-hero pt-32 pb-16 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center">
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Local <span class="text-secondary">Sightseeing</span></h1>
+<p class="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
+Explore Tirupati's sacred temples and cultural attractions with our expert guides and comfortable vehicles. Customized itineraries for unforgettable experiences.
+</p>
+<div class="mt-8">
+<a href="book.html" class="bg-secondary text-white px-8 py-3 !rounded-button font-semibold text-lg hover:bg-orange-600 transition-colors inline-block">
+Book Your Tour
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Top Attractions Section -->
+<section class="py-16 md:py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Tirupati's Top Attractions</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<!-- Tirumala Venkateswara Temple -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="Venkateshwara-Swamy-Face-Close-up.webp" alt="Tirumala Venkateswara Temple" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Tirumala Venkateswara Temple</h3>
+<p class="text-gray-600 mb-4">
+One of the richest temples in India. Witness the sacred darshan of Lord Venkateswara and experience spiritual bliss with thousands of pilgrims.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 12 km from Tirupati City</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 3-4 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: ₹0 (Free with darshan)</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+
+<!-- Kanipakam Temple -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="lord-ganesha-ganesha-festival_54391-1809.avif" alt="Kanipakam Temple" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Kanipakam Varasiddhi Vinayaka</h3>
+<p class="text-gray-600 mb-4">
+A historic temple dedicated to Lord Ganesha, believed to be 6000 years old. Visit the beautiful temple complex and surrounding water tank.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 36 km from Tirupati</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 2-3 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: ₹20-30</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+
+<!-- Sri Padmavati Temple -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="padmavathiammavaru.png" alt="Sri Padmavati Temple" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Sri Padmavati Temple</h3>
+<p class="text-gray-600 mb-4">
+Dedicated to the consort of Lord Venkateswara. Experience the divine presence and beautiful temple architecture in a peaceful setting.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 3 km from Tirupati</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 1-2 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: Free</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+
+<!-- Chandragiri Fort -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="chandragiri-fort.jpeg" alt="Chandragiri Fort" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Chandragiri Fort</h3>
+<p class="text-gray-600 mb-4">
+A 10th-century fort offering panoramic views of Tirupati. Explore the historical significance and enjoy cable car rides to the hill fort.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 11 km from Tirupati</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 2-3 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: ₹30-50</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+
+<!-- Sri Kapileswara Temple -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="kapila-theertham-falls.jpg" alt="Sri Kapileswara Temple" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Sri Kapileswara Temple</h3>
+<p class="text-gray-600 mb-4">
+Ancient Shiva temple with Kapila Theertham waterfalls. A scenic location perfect for spiritual seekers and nature lovers alike.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 15 km from Tirupati</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 2-3 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: Free</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+
+<!-- ISKCON Temple -->
+<div class="attraction-card bg-white !rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+<div class="relative h-64 bg-gray-200">
+<img src="iskcon-temple-tirupati.jpg" alt="ISKCON Temple" class="w-full h-full object-cover">
+</div>
+<div class="p-6">
+<h3 class="text-2xl font-bold text-gray-900 mb-2">ISKCON Temple Tirupati</h3>
+<p class="text-gray-600 mb-4">
+Modern temple dedicated to Lord Krishna with beautiful architecture and spiritual ambiance. Experience devotional practices and culture.
+</p>
+<div class="space-y-2 mb-4">
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-map-pin-line text-secondary mr-2"></i>
+<span>Distance: 5 km from Tirupati</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-time-line text-secondary mr-2"></i>
+<span>Duration: 1-2 hours</span>
+</div>
+<div class="flex items-center text-sm text-gray-700">
+<i class="ri-price-tag-line text-secondary mr-2"></i>
+<span>Entry: Free</span>
+</div>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book This Tour
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Tour Packages Section -->
+<section class="py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Our Tour Packages</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<!-- Half Day Tour -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-blue-100 feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-primary/10 !rounded-full mb-4">
+<i class="ri-time-line ri-2x text-primary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Half Day Tour</h3>
+<p class="text-gray-600 mb-6">
+Explore key attractions in 4-5 hours. Perfect for travelers with limited time. Visit 2-3 major temples with expert guidance.
+</p>
+<div class="mb-4">
+<span class="duration-badge">4-5 Hours</span>
+</div>
+<div class="space-y-2 mb-6 text-sm text-gray-700">
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Professional Guide
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Comfortable AC Vehicle
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Parking & Entry Assistance
+</div>
+</div>
+<div class="price-tag mb-4">
+From ₹999
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book Now
+</a>
+</div>
+
+<!-- Full Day Tour -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-secondary feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-secondary/10 !rounded-full mb-4">
+<i class="ri-sun-line ri-2x text-secondary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Full Day Tour</h3>
+<p class="text-gray-600 mb-6">
+Comprehensive city tour covering major temples, historical sites, and scenic spots. Includes lunch break and photography stops.
+</p>
+<div class="mb-4">
+<span class="duration-badge">8-10 Hours</span>
+</div>
+<div class="space-y-2 mb-6 text-sm text-gray-700">
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Expert Local Guide
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Lunch Included
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+All Entrance Fees
+</div>
+</div>
+<div class="price-tag mb-4">
+From ₹1,799
+</div>
+<a href="book.html" class="w-full bg-secondary text-white py-3 !rounded-button font-semibold text-center hover:bg-orange-600 transition-colors inline-block">
+Book Now
+</a>
+</div>
+
+<!-- Customized Tour -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-green-100 feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-green-600/10 !rounded-full mb-4">
+<i class="ri-palette-line ri-2x text-green-600"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Customized Tour</h3>
+<p class="text-gray-600 mb-6">
+Design your own itinerary. Choose attractions, duration, and experiences. Flexible timing and personalized service.
+</p>
+<div class="mb-4">
+<span class="duration-badge">Flexible Hours</span>
+</div>
+<div class="space-y-2 mb-6 text-sm text-gray-700">
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Your Choice of Sites
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+Personal Guide
+</div>
+<div class="flex items-center">
+<i class="ri-check-line text-secondary mr-2 font-bold"></i>
+VIP Darshan Options
+</div>
+</div>
+<div class="price-tag mb-4">
+Custom Pricing
+</div>
+<a href="book.html" class="w-full bg-green-600 text-white py-3 !rounded-button font-semibold text-center hover:bg-green-700 transition-colors inline-block">
+Book Now
+</a>
+</div>
+</div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="py-16 md:py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Why Choose Our Sightseeing Tours?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-primary !rounded-full flex items-center justify-center mr-4">
+<i class="ri-user-star-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Expert Local Guides</h3>
+</div>
+<p class="text-gray-700">
+Knowledgeable guides with deep understanding of Tirupati's history, culture, and spiritual significance. Engaging stories and authentic experiences.
+</p>
+</div>
+
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-secondary !rounded-full flex items-center justify-center mr-4">
+<i class="ri-car-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Comfortable Vehicles</h3>
+</div>
+<p class="text-gray-700">
+Air-conditioned vehicles with modern amenities. Wide variety of options from sedans to SUVs and coaches for group tours.
+</p>
+</div>
+
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-green-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-map-pin-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Strategic Planning</h3>
+</div>
+<p class="text-gray-700">
+Optimized routes to maximize time at attractions. Skip-the-line access at major temples and insider tips for best experiences.
+</p>
+</div>
+
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-purple-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-price-tag-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Best Value Pricing</h3>
+</div>
+<p class="text-gray-700">
+Competitive rates with transparent pricing. Group discounts and package deals available. No hidden charges guaranteed.
+</p>
+</div>
+
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-red-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-phone-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">24/7 Support</h3>
+</div>
+<p class="text-gray-700">
+Round-the-clock customer support for queries and assistance. Real-time updates and flexibility to adjust plans as needed.
+</p>
+</div>
+
+<div class="feature-card bg-white p-8 !rounded-2xl shadow-lg">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-yellow-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-shield-check-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Safety & Comfort</h3>
+</div>
+<p class="text-gray-700">
+Professional drivers with verified backgrounds. Well-maintained vehicles with insurance coverage. Focus on passenger safety always.
+</p>
+</div>
+</div>
+</section>
+
+<!-- Booking Process Section -->
+<section class="py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Simple Booking Process</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+1
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Choose Tour</h3>
+<p class="text-gray-600">
+Select from our pre-designed tours or customize your own itinerary based on preferences.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+2
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Pick Date & Time</h3>
+<p class="text-gray-600">
+Choose your preferred travel date and time. Select vehicle type for comfortable journey.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+3
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Confirm & Pay</h3>
+<p class="text-gray-600">
+Review booking details and proceed to secure payment through our trusted payment gateway.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+4
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Enjoy Tour</h3>
+<p class="text-gray-600">
+Meet your driver and guide at scheduled time. Sit back and enjoy your sightseeing experience!
+</p>
+</div>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 md:py-20 bg-gradient-to-r from-primary to-blue-600 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Explore Tirupati's Treasures?</h2>
+<p class="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
+Book your sightseeing tour today and discover the spiritual and cultural wonders of Tirupati with our expert guides and comfortable vehicles.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="book.html" class="bg-secondary text-white px-8 py-4 !rounded-button font-semibold text-lg hover:bg-orange-600 transition-colors inline-block">
+Book Your Tour
+</a>
+<a href="tel:+919000374764" class="border-2 border-white text-white px-8 py-4 !rounded-button font-semibold text-lg hover:bg-white hover:text-primary transition-colors inline-block">
+Call: +91 9000374764
+</a>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div>
+<div class="mb-6">
+<img src="https://static.readdy.ai/image/818077ef9c911014bae9ea13c42e9810/25106ed40b5035becd46f2027125f886.jpeg"
+alt="Parnika Cabs" class="h-12 w-12 rounded-full object-cover">
+</div>
+<p class="text-white/80 mb-6">
+Your trusted partner for comfortable and reliable transportation in Tirupati and beyond.
+</p>
+<div class="flex space-x-4">
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-facebook-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-twitter-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-instagram-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-whatsapp-fill text-white"></i>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+<ul class="space-y-3">
+<li><a href="index.html" class="text-white/80 hover:text-secondary transition-colors">Home</a></li>
+<li><a href="about.html" class="text-white/80 hover:text-secondary transition-colors">About Us</a></li>
+<li><a href="airporttransfers.html" class="text-white/80 hover:text-secondary transition-colors">Airport Transfers</a></li>
+<li><a href="outstationtrips.html" class="text-white/80 hover:text-secondary transition-colors">Outstation Trips</a></li>
+<li><a href="corporatetravel.html" class="text-white/80 hover:text-secondary transition-colors">Corporate Travel</a></li>
+<li><a href="premiumrental.html" class="text-white/80 hover:text-secondary transition-colors">Premium Rental</a></li>
+<li><a href="contact.html" class="text-white/80 hover:text-secondary transition-colors">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Services</h3>
+<ul class="space-y-3">
+<li><a href="airporttransfers.html" class="text-white/80 hover:text-secondary transition-colors">Airport Transfer</a></li>
+<li><a href="localsightseeing.html" class="text-white/80 hover:text-secondary transition-colors">Local Sightseeing</a></li>
+<li><a href="outstationtrips.html" class="text-white/80 hover:text-secondary transition-colors">Outstation Trips</a></li>
+<li><a href="corporatetravel.html" class="text-white/80 hover:text-secondary transition-colors">Corporate Travel</a></li>
+<li><a href="weddingevents.html" class="text-white/80 hover:text-secondary transition-colors">Wedding & Events</a></li>
+<li><a href="premiumrental.html" class="text-white/80 hover:text-secondary transition-colors">Premium Rental</a></li>
+<li><a href="services.html" class="text-white/80 hover:text-secondary transition-colors">Wedding Cars</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+<ul class="space-y-3">
+<li class="flex items-center text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2">
+<i class="ri-phone-line text-sm"></i>
+</div>
+<a href="tel:+919000374764" class="text-white/80 hover:underline">+91 9000374764</a>
+</li>
+<li class="flex items-center text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2">
+<i class="ri-mail-line text-sm"></i>
+</div>
+<a href="mailto:parnikacabs.com@gmail.com" class="text-white/80 hover:underline">parnikacabs.com@gmail.com</a>
+</li>
+<li class="flex items-start text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2 mt-1">
+<i class="ri-map-pin-line text-sm"></i>
+</div>
+D No 6-83/A, 1st Floor,
+Sathya Sai Nagar,
+Tirupati, Chittoor,
+Andhra Pradesh - 517501.
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/20 mt-12 pt-8 text-center">
+<p class="text-white/60 mb-4">
+© 2025 Parnika Cabs. All rights reserved. Designed By "UPliv".
+</p>
+<div class="flex justify-center space-x-6 text-sm flex-wrap">
+<a href="privacy-policy.html" class="text-white/80 hover:text-secondary transition-colors">Privacy Policy</a>
+<span class="text-white/40">|</span>
+<a href="terms-conditions.html" class="text-white/80 hover:text-secondary transition-colors">Terms of Service</a>
+<span class="text-white/40">|</span>
+<a href="contact.html" class="text-white/80 hover:text-secondary transition-colors">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Mobile Bottom Navigation -->
+<div class="mobile-bottom-nav md:hidden">
+<div class="flex justify-around items-center py-2">
+<a href="index.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-home-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a href="vehicles.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-car-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Vehicles</span>
+</a>
+<a href="localsightseeing.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-map-pin-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Tours</span>
+</a>
+<a href="contact.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-phone-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Contact</span>
+</a>
+</div>
+</div>
+
+<!-- Chat Support Float Button -->
+<div class="chat-float">
+<button id="chat-toggle" class="bg-primary text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-blue-700 transition-all flex items-center justify-center relative animate-pulse">
+<i class="ri-message-3-fill ri-lg sm:ri-2x"></i>
+<div class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 !rounded-full flex items-center justify-center">
+<span class="text-xs text-white font-bold">1</span>
+</div>
+</button>
+</div>
+
+<!-- WhatsApp Float Button -->
+<div class="whatsapp-float">
+	<a href="https://wa.me/919000374764?text=Hi%20Parnika%20Cabs%20I%20need%20sightseeing%20tour" target="_blank" rel="noopener" class="bg-green-500 text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-green-600 transition-colors flex items-center justify-center inline-flex">
+		<i class="ri-whatsapp-fill ri-lg sm:ri-2x"></i>
+	</a>
+</div>
+
+<script id="mobile-menu-toggle">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+const mobileMenu = document.querySelector('.mobile-menu');
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+});
+</script>
+
+<script id="live-chat-support">
+document.addEventListener('DOMContentLoaded', function() {
+const chatToggle = document.getElementById('chat-toggle');
+const chatWidget = document.getElementById('chat-widget');
+const chatClose = document.getElementById('chat-close');
+
+chatToggle.addEventListener('click', function() {
+if(chatWidget) chatWidget.classList.add('active');
+chatToggle.style.display = 'none';
+});
+
+if(chatClose) {
+chatClose.addEventListener('click', function() {
+chatWidget.classList.remove('active');
+chatToggle.style.display = 'flex';
+});
+}
+});
+</script>
+
+	<!-- WhatsApp Float Button -->
+	<div class="whatsapp-float">
+		<a href="https://wa.me/919000374764?text=Hi%20Parnika%20Cabs" target="_blank" rel="noopener"
+			class="bg-green-500 text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-green-600 transition-colors flex items-center justify-center inline-flex">
+			<i class="ri-whatsapp-fill ri-lg sm:ri-2x"></i>
+		</a>
+	</div>
+	<!-- Call Float Button -->
+	<div class="call-float">
+		<a href="tel:+919000374764"
+			class="bg-blue-600 text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center inline-flex">
+			<i class="ri-phone-fill ri-lg sm:ri-2x"></i>
+		</a>
+	</div>
+</body>
+</html>

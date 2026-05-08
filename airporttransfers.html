@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airport Transfers - Parnika Cabs | Reliable Tirupati Airport Taxi Service</title>
+<meta name="description" content="Book reliable airport transfer services in Tirupati with Parnika Cabs. Professional drivers, competitive rates, and 24/7 availability. Chennai, Bangalore, and Hyderabad airport transfers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#1e40af',
+secondary: '#f97316'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+},
+fontFamily: {
+'pacifico': ['Pacifico', 'serif'],
+'inter': ['Inter', 'sans-serif']
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'Inter', sans-serif;
+background-color: #ffffff !important;
+}
+.airport-hero {
+background-image: url('venkateshwara-swamy-face-close-up.webp');
+background-size: cover;
+background-position: center;
+position: relative;
+overflow: hidden;
+}
+.airport-hero::before {
+content: '';
+position: absolute;
+inset: 0;
+background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(15, 23, 42, 0.7));
+z-index: 0;
+}
+.airport-hero > * {
+position: relative;
+z-index: 1;
+}
+.service-card {
+transition: all 0.3s ease;
+}
+.service-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.feature-card {
+transition: all 0.3s ease;
+}
+.feature-card:hover {
+transform: translateY(-8px);
+}
+.whatsapp-float {
+position: fixed;
+bottom: 2rem;
+right: 2rem;
+z-index: 1000;
+animation: pulse 2s infinite;
+}
+.call-float {
+position: fixed;
+bottom: 2rem;
+right: 10rem;
+z-index: 1000;
+}
+@keyframes pulse {
+0% { transform: scale(1); }
+50% { transform: scale(1.05); }
+100% { transform: scale(1); }
+}
+.chat-float {
+position: fixed;
+bottom: 2rem;
+right: 6rem;
+z-index: 1000;
+}
+		@media (max-width: 768px) {
+			.whatsapp-float {
+				bottom: 6rem;
+				right: 1rem;
+			}
+
+			.chat-float {
+				bottom: 6rem;
+				right: 4.5rem;
+			}
+
+			.call-float {
+				bottom: 6rem;
+				right: 8rem;
+			}
+		}
+.chat-widget {
+position: fixed;
+bottom: 8rem;
+right: 1rem;
+width: 350px;
+max-width: calc(100vw - 2rem);
+height: 500px;
+max-height: calc(100vh - 10rem);
+background: white;
+border-radius: 20px;
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+z-index: 1000;
+transform: translateY(100%) scale(0.8);
+opacity: 0;
+visibility: hidden;
+transition: all 0.3s ease;
+overflow: hidden;
+}
+.chat-widget.active {
+transform: translateY(0) scale(1);
+opacity: 1;
+visibility: visible;
+}
+.chat-header {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+color: white;
+padding: 1rem;
+display: flex;
+align-items: center;
+justify-content: between;
+}
+.chat-messages {
+height: 350px;
+overflow-y: auto;
+padding: 1rem;
+background: #f8fafc;
+}
+.chat-input-area {
+padding: 1rem;
+border-top: 1px solid #e5e7eb;
+background: white;
+}
+.message {
+margin-bottom: 1rem;
+}
+.message.agent {
+display: flex;
+align-items: flex-start;
+}
+.message.user {
+display: flex;
+align-items: flex-start;
+justify-content: flex-end;
+}
+.message-bubble {
+max-width: 80%;
+padding: 0.75rem 1rem;
+border-radius: 18px;
+font-size: 0.875rem;
+line-height: 1.4;
+}
+.message.agent .message-bubble {
+background: white;
+color: #374151;
+border-bottom-left-radius: 6px;
+box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.message.user .message-bubble {
+background: #1e40af;
+color: white;
+border-bottom-right-radius: 6px;
+}
+.agent-avatar {
+width: 32px;
+height: 32px;
+border-radius: 50%;
+margin-right: 0.5rem;
+flex-shrink: 0;
+}
+.typing-indicator {
+display: flex;
+align-items: center;
+padding: 0.75rem 1rem;
+background: white;
+border-radius: 18px;
+border-bottom-left-radius: 6px;
+box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+max-width: 80px;
+}
+.typing-dots {
+display: flex;
+align-items: center;
+}
+.typing-dot {
+width: 8px;
+height: 8px;
+border-radius: 50%;
+background: #9ca3af;
+margin: 0 2px;
+animation: typing 1.4s infinite;
+}
+.typing-dot:nth-child(2) {
+animation-delay: 0.2s;
+}
+.typing-dot:nth-child(3) {
+animation-delay: 0.4s;
+}
+@keyframes typing {
+0%, 60%, 100% {
+transform: translateY(0);
+}
+30% {
+transform: translateY(-10px);
+}
+}
+.quick-replies {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin-top: 0.5rem;
+}
+.quick-reply {
+background: #e5e7eb;
+color: #374151;
+padding: 0.5rem 1rem;
+border-radius: 20px;
+font-size: 0.875rem;
+cursor: pointer;
+transition: all 0.2s ease;
+border: none;
+}
+.quick-reply:hover {
+background: #1e40af;
+color: white;
+}
+@media (max-width: 768px) {
+.chat-widget {
+bottom: 10rem;
+width: calc(100vw - 2rem);
+height: 450px;
+right: 1rem;
+}
+}
+.mobile-bottom-nav {
+position: fixed;
+bottom: 0;
+left: 0;
+right: 0;
+background: white;
+border-top: 1px solid #e5e7eb;
+z-index: 50;
+}
+.mobile-nav-item {
+transition: all 0.3s ease;
+}
+.mobile-nav-item.active {
+color: #1e40af;
+}
+.mobile-nav-item.active .nav-icon {
+background-color: #1e40af;
+color: white;
+}
+@media (min-width: 769px) {
+.mobile-bottom-nav {
+display: none;
+}
+}
+.popup-overlay {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: rgba(0, 0, 0, 0.6);
+z-index: 9999;
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+visibility: hidden;
+transition: all 0.3s ease;
+}
+.popup-overlay.active {
+opacity: 1;
+visibility: visible;
+}
+.popup-content {
+background: white;
+max-width: 500px;
+width: 90%;
+max-height: 90vh;
+overflow-y: auto;
+border-radius: 20px !important;
+transform: scale(0.8) translateY(20px);
+transition: all 0.3s ease;
+position: relative;
+scrollbar-width: none;
+}
+.popup-content::-webkit-scrollbar {
+display: none;
+}
+.popup-overlay.active .popup-content {
+transform: scale(1) translateY(0);
+}
+.divine-gradient {
+background: linear-gradient(135deg, #1e40af 0%, #f97316 100%) !important;
+color: #ffffff !important;
+}
+.popup-content {
+color: #111827;
+}
+.divine-pattern {
+background-image: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+radial-gradient(circle at 40% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+}
+.counter {
+font-weight: 700;
+color: #f97316;
+}
+.testimonial-card {
+transition: all 0.3s ease;
+}
+.testimonial-card:hover {
+transform: translateY(-4px);
+}
+.nav-link {
+position: relative;
+transition: color 0.3s ease;
+}
+.nav-link:hover {
+color: #f97316;
+}
+.nav-link::after {
+content: '';
+position: absolute;
+bottom: -2px;
+left: 0;
+width: 0;
+height: 2px;
+background-color: #f97316;
+transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+width: 100%;
+}
+.mobile-menu button {
+  background-color: #f97316 !important;
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.4), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transform: scale(1);
+  transition: all 0.3s ease;
+  color: #1e40af !important;
+}
+.mobile-menu button:hover {
+  box-shadow: 0 12px 32px rgba(249, 115, 22, 0.5), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+  transform: scale(1.02);
+}
+.popup-content .grid .text-center {
+	background-color: #ffffff !important;
+	color: #111827 !important;
+	box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.popup-content .grid .text-center p,
+.popup-content .grid .text-center .w-12 i {
+	color: inherit !important;
+}
+.price-tag {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+color: white;
+padding: 0.5rem 1rem;
+border-radius: 8px;
+font-weight: 600;
+display: inline-block;
+}
+.airport-list {
+list-style: none;
+}
+.airport-list li {
+display: flex;
+align-items: center;
+margin-bottom: 1rem;
+padding: 1rem;
+background: #f8fafc;
+border-radius: 12px;
+border-left: 4px solid #f97316;
+}
+.airport-list i {
+color: #f97316;
+margin-right: 1rem;
+font-size: 1.25rem;
+}
+</style>
+<link rel="icon" href="logo.jpeg" type="image/avif">
+<link rel="apple-touch-icon" href="logo.jpeg">
+<meta name="theme-color" content="#1e40af">
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md z-50 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<div class="flex-shrink-0">
+<img src="https://static.readdy.ai/image/818077ef9c911014bae9ea13c42e9810/25106ed40b5035becd46f2027125f886.jpeg"
+alt="Parnika Cabs" class="h-12 w-12 rounded-full object-cover">
+</div>
+</div>
+<div class="hidden md:block">
+<div class="ml-10 flex items-baseline space-x-8">
+<a href="index.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Home</a>
+<a href="about.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">About Us</a>
+<a href="services.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Services</a>
+<a href="vehicles.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Our Vehicles</a>
+<a href="packages.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Packages</a>
+<a href="blog.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Blog</a>
+<a href="contact.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Contact</a>
+</div>
+</div>
+<div class="hidden md:block">
+<a href="book.html" class="bg-secondary text-white px-6 py-2 !rounded-button font-medium hover:bg-orange-600 transition-colors whitespace-nowrap">
+Book Now
+</a>
+</div>
+<div class="md:hidden">
+<button class="mobile-menu-btn text-gray-900 hover:text-secondary">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line ri-lg"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile menu -->
+<div class="mobile-menu hidden md:hidden bg-white border-t">
+<div class="px-2 pt-2 pb-3 space-y-1">
+<a href="index.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Home</a>
+<a href="about.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">About Us</a>
+<a href="services.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Services</a>
+<a href="vehicles.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Our Vehicles</a>
+<a href="packages.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Packages</a>
+<a href="blog.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Blog</a>
+<a href="contact.html" class="block px-3 py-2 text-gray-900 hover:text-secondary">Contact</a>
+<a href="book.html" class="w-full text-left bg-secondary text-white px-3 py-2 !rounded-button font-medium mt-4 whitespace-nowrap inline-block">
+Book Now
+</a>
+</div>
+</div>
+</nav>
+
+<!-- Airport Transfer Hero Section -->
+<section class="airport-hero pt-32 pb-16 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center">
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Airport <span class="text-secondary">Transfers</span></h1>
+<p class="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
+Professional, reliable, and affordable airport transportation. Pre-booked vehicles, experienced drivers, and 24/7 availability for all major airports.
+</p>
+<div class="mt-8">
+<a href="book.html" class="bg-secondary text-white px-8 py-3 !rounded-button font-semibold text-lg hover:bg-orange-600 transition-colors inline-block">
+Book Your Transfer
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Airport Coverage Section -->
+<section class="py-16 md:py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Airport Coverage</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Chennai Airport -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-secondary/10 !rounded-full mb-6">
+<i class="ri-flight-takeoff-line ri-2x text-secondary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Chennai Airport</h3>
+<p class="text-gray-600 mb-6">
+Distance: 230 km | Duration: 4-5 hours
+</p>
+<div class="space-y-3 mb-6">
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Pickup from Terminal</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Real-time Flight Tracking</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Professional Drivers</span>
+</div>
+</div>
+<div class="price-tag">
+From ₹2,800
+</div>
+</div>
+
+<!-- Bangalore Airport -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-secondary/10 !rounded-full mb-6">
+<i class="ri-flight-takeoff-line ri-2x text-secondary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Bangalore Airport</h3>
+<p class="text-gray-600 mb-6">
+Distance: 280 km | Duration: 5-6 hours
+</p>
+<div class="space-y-3 mb-6">
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Comfortable Seating</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Climate Control</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Door-to-Door Service</span>
+</div>
+</div>
+<div class="price-tag">
+From ₹3,200
+</div>
+</div>
+
+<!-- Hyderabad Airport -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg feature-card">
+<div class="flex items-center justify-center w-16 h-16 bg-secondary/10 !rounded-full mb-6">
+<i class="ri-flight-takeoff-line ri-2x text-secondary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Hyderabad Airport</h3>
+<p class="text-gray-600 mb-6">
+Distance: 170 km | Duration: 3-4 hours
+</p>
+<div class="space-y-3 mb-6">
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>24/7 Availability</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>Affordable Rates</span>
+</div>
+<div class="flex items-center text-gray-700">
+<i class="ri-check-line text-secondary mr-3 font-bold"></i>
+<span>On-Time Guarantee</span>
+</div>
+</div>
+<div class="price-tag">
+From ₹2,100
+</div>
+</div>
+</div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Why Choose Our Airport Transfers?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="service-card bg-gradient-to-br from-blue-50 to-blue-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-primary !rounded-full flex items-center justify-center mr-4">
+<i class="ri-time-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">On-Time Guarantee</h3>
+</div>
+<p class="text-gray-700">
+We pride ourselves on punctuality. Our drivers track traffic patterns and arrive at your destination exactly when promised.
+</p>
+</div>
+
+<div class="service-card bg-gradient-to-br from-orange-50 to-orange-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-secondary !rounded-full flex items-center justify-center mr-4">
+<i class="ri-currency-rupee-circle-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Competitive Pricing</h3>
+</div>
+<p class="text-gray-700">
+No hidden charges. Transparent pricing with flexible payment options. Group discounts available for corporate bookings.
+</p>
+</div>
+
+<div class="service-card bg-gradient-to-br from-green-50 to-green-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-green-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-shield-check-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Safety First</h3>
+</div>
+<p class="text-gray-700">
+All vehicles are regularly maintained and insured. Our drivers are trained professionals with clean driving records.
+</p>
+</div>
+
+<div class="service-card bg-gradient-to-br from-purple-50 to-purple-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-purple-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-customer-service-2-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">24/7 Customer Support</h3>
+</div>
+<p class="text-gray-700">
+Our dedicated support team is available round the clock. Call, chat, or email us for any assistance or special requests.
+</p>
+</div>
+
+<div class="service-card bg-gradient-to-br from-red-50 to-red-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-red-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-map-pin-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Easy Booking</h3>
+</div>
+<p class="text-gray-700">
+Simple online booking process. Real-time confirmation, GPS tracking, and driver details available within seconds.
+</p>
+</div>
+
+<div class="service-card bg-gradient-to-br from-yellow-50 to-yellow-100 p-8 !rounded-2xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 bg-yellow-600 !rounded-full flex items-center justify-center mr-4">
+<i class="ri-roadmap-line text-white ri-lg"></i>
+</div>
+<h3 class="text-xl font-bold text-gray-900">Best Routes</h3>
+</div>
+<p class="text-gray-700">
+Our drivers know the fastest and safest routes. Avoid traffic delays with our intelligent route planning system.
+</p>
+</div>
+</div>
+</section>
+
+<!-- Booking Process Section -->
+<section class="py-16 md:py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Simple Booking Process</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+1
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Select Route</h3>
+<p class="text-gray-600">
+Choose your departure and destination airports with preferred date and time.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+2
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Select Vehicle</h3>
+<p class="text-gray-600">
+Pick from our range of vehicles based on passenger count and comfort preference.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+3
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Confirm & Pay</h3>
+<p class="text-gray-600">
+Review your booking details and proceed to payment through secure payment gateway.
+</p>
+</div>
+
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-white !rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+4
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-2">Get Pickup</h3>
+<p class="text-gray-600">
+Receive driver details and vehicle information. Track pickup in real-time via GPS.
+</p>
+</div>
+</div>
+</section>
+
+<!-- Vehicle Fleet for Transfers -->
+<section class="py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-4">Fleet for Airport Transfers</h2>
+<p class="text-gray-600 text-center mb-16 max-w-2xl mx-auto">
+Choose the perfect vehicle for your airport transfer based on passenger count and luggage requirements.
+</p>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Sedan -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-gray-100">
+<div class="flex items-center justify-center w-16 h-16 bg-primary/10 !rounded-full mb-4">
+<i class="ri-car-line ri-2x text-primary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Sedan (Swift Dzire / Etios)</h3>
+<div class="space-y-3 mb-6">
+<p class="text-gray-700"><strong>Passengers:</strong> Up to 4</p>
+<p class="text-gray-700"><strong>Luggage:</strong> 3-4 bags</p>
+<p class="text-gray-700"><strong>Best For:</strong> Solo travelers & couples</p>
+</div>
+<div class="bg-blue-50 p-4 !rounded-lg mb-4">
+<p class="text-primary font-bold">From ₹1,200/trip</p>
+</div>
+<a href="book.html" class="w-full bg-primary text-white py-3 !rounded-button font-semibold text-center hover:bg-blue-800 transition-colors inline-block">
+Book Sedan
+</a>
+</div>
+
+<!-- SUV -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-secondary">
+<div class="flex items-center justify-center w-16 h-16 bg-secondary/10 !rounded-full mb-4">
+<i class="ri-jeep-line ri-2x text-secondary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">SUV (Innova / Crysta)</h3>
+<div class="space-y-3 mb-6">
+<p class="text-gray-700"><strong>Passengers:</strong> 5-9</p>
+<p class="text-gray-700"><strong>Luggage:</strong> 6-8 bags</p>
+<p class="text-gray-700"><strong>Best For:</strong> Families & groups</p>
+</div>
+<div class="bg-orange-50 p-4 !rounded-lg mb-4">
+<p class="text-secondary font-bold">From ₹2,200/trip</p>
+</div>
+<a href="book.html" class="w-full bg-secondary text-white py-3 !rounded-button font-semibold text-center hover:bg-orange-600 transition-colors inline-block">
+Book SUV
+</a>
+</div>
+
+<!-- Tempo Traveller -->
+<div class="bg-white p-8 !rounded-2xl shadow-lg border-2 border-gray-100">
+<div class="flex items-center justify-center w-16 h-16 bg-green-600/10 !rounded-full mb-4">
+<i class="ri-bus-line ri-2x text-green-600"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-2">Coach (Tempo Traveller)</h3>
+<div class="space-y-3 mb-6">
+<p class="text-gray-700"><strong>Passengers:</strong> 12-13</p>
+<p class="text-gray-700"><strong>Luggage:</strong> 12+ bags</p>
+<p class="text-gray-700"><strong>Best For:</strong> Large groups & tours</p>
+</div>
+<div class="bg-green-50 p-4 !rounded-lg mb-4">
+<p class="text-green-600 font-bold">From ₹4,200/trip</p>
+</div>
+<a href="book.html" class="w-full bg-green-600 text-white py-3 !rounded-button font-semibold text-center hover:bg-green-700 transition-colors inline-block">
+Book Coach
+</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-16 md:py-20 bg-gray-50">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">Frequently Asked Questions</h2>
+<div class="space-y-6">
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+When should I book my airport transfer?
+</h3>
+<p class="text-gray-600">
+We recommend booking at least 24 hours in advance. However, we can arrange last-minute transfers subject to vehicle availability.
+</p>
+</div>
+
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+Do you offer meet & greet service?
+</h3>
+<p class="text-gray-600">
+Yes! Our driver will hold a sign with your name at the arrival gate. This service is complimentary for all airport transfers.
+</p>
+</div>
+
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+What if my flight is delayed?
+</h3>
+<p class="text-gray-600">
+No problem! We track your flight in real-time and adjust our pickup time accordingly at no extra charge. Just inform us about the delay.
+</p>
+</div>
+
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+Are the vehicles air-conditioned?
+</h3>
+<p class="text-gray-600">
+Absolutely! All our vehicles are equipped with modern air-conditioning systems for your comfort, especially in Tirupati's warm climate.
+</p>
+</div>
+
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+Can I make changes to my booking?
+</h3>
+<p class="text-gray-600">
+Yes, you can modify your booking up to 6 hours before your scheduled pickup. Contact our support team for quick amendments.
+</p>
+</div>
+
+<div class="bg-white p-6 !rounded-2xl shadow-md">
+<h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+<i class="ri-question-line text-secondary mr-3 text-2xl"></i>
+What payment methods do you accept?
+</h3>
+<p class="text-gray-600">
+We accept credit/debit cards, UPI, net banking, and digital wallets. Payments are secured with SSL encryption for your safety.
+</p>
+</div>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 md:py-20 bg-gradient-to-r from-primary to-blue-600 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl md:text-4xl font-bold mb-6">Ready for Hassle-Free Airport Transfer?</h2>
+<p class="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
+Book your airport transfer now and travel with confidence. Professional drivers, comfortable vehicles, and guaranteed on-time service.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="book.html" class="bg-secondary text-white px-8 py-4 !rounded-button font-semibold text-lg hover:bg-orange-600 transition-colors inline-block">
+Book Now
+</a>
+<a href="tel:+919000374764" class="border-2 border-white text-white px-8 py-4 !rounded-button font-semibold text-lg hover:bg-white hover:text-primary transition-colors inline-block">
+Call: +91 9000374764
+</a>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div>
+<div class="mb-6">
+<img src="https://static.readdy.ai/image/818077ef9c911014bae9ea13c42e9810/25106ed40b5035becd46f2027125f886.jpeg"
+alt="Parnika Cabs" class="h-12 w-12 rounded-full object-cover">
+</div>
+<p class="text-white/80 mb-6">
+Your trusted partner for comfortable and reliable transportation in Tirupati and beyond.
+</p>
+<div class="flex space-x-4">
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-facebook-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-twitter-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-instagram-fill text-white"></i>
+</div>
+<div class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-secondary transition-colors cursor-pointer">
+<i class="ri-whatsapp-fill text-white"></i>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+<ul class="space-y-3">
+<li><a href="index.html" class="text-white/80 hover:text-secondary transition-colors">Home</a></li>
+<li><a href="about.html" class="text-white/80 hover:text-secondary transition-colors">About Us</a></li>
+<li><a href="services.html" class="text-white/80 hover:text-secondary transition-colors">Services</a></li>
+<li><a href="vehicles.html" class="text-white/80 hover:text-secondary transition-colors">Our Fleet</a></li>
+<li><a href="localsightseeing.html" class="text-white/80 hover:text-secondary transition-colors">Local Sightseeing</a></li>
+<li><a href="outstationtrips.html" class="text-white/80 hover:text-secondary transition-colors">Outstation Trips</a></li>
+<li><a href="corporatetravel.html" class="text-white/80 hover:text-secondary transition-colors">Corporate Travel</a></li>
+<li><a href="premiumrental.html" class="text-white/80 hover:text-secondary transition-colors">Premium Rental</a></li>
+<li><a href="contact.html" class="text-white/80 hover:text-secondary transition-colors">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Services</h3>
+<ul class="space-y-3">
+<li><a href="airporttransfers.html" class="text-white/80 hover:text-secondary transition-colors">Airport Transfer</a></li>
+<li><a href="localsightseeing.html" class="text-white/80 hover:text-secondary transition-colors">Local Sightseeing</a></li>
+<li><a href="outstationtrips.html" class="text-white/80 hover:text-secondary transition-colors">Outstation Trips</a></li>
+<li><a href="corporatetravel.html" class="text-white/80 hover:text-secondary transition-colors">Corporate Travel</a></li>
+<li><a href="weddingevents.html" class="text-white/80 hover:text-secondary transition-colors">Wedding & Events</a></li>
+<li><a href="premiumrental.html" class="text-white/80 hover:text-secondary transition-colors">Premium Rental</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+<ul class="space-y-3">
+<li class="flex items-center text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2">
+<i class="ri-phone-line text-sm"></i>
+</div>
+<a href="tel:+919000374764" class="text-white/80 hover:underline">+91 9000374764</a>
+</li>
+<li class="flex items-center text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2">
+<i class="ri-mail-line text-sm"></i>
+</div>
+<a href="mailto:parnikacabs.com@gmail.com" class="text-white/80 hover:underline">parnikacabs.com@gmail.com</a>
+</li>
+<li class="flex items-start text-white/80">
+<div class="w-5 h-5 flex items-center justify-center mr-2 mt-1">
+<i class="ri-map-pin-line text-sm"></i>
+</div>
+D No 6-83/A, 1st Floor,
+Sathya Sai Nagar,
+Tirupati, Chittoor,
+Andhra Pradesh - 517501.
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/20 mt-12 pt-8 text-center">
+<p class="text-white/60 mb-4">
+© 2025 Parnika Cabs. All rights reserved. Designed By "UPliv".
+</p>
+<div class="flex justify-center space-x-6 text-sm flex-wrap">
+<a href="privacy-policy.html" class="text-white/80 hover:text-secondary transition-colors">Privacy Policy</a>
+<span class="text-white/40">|</span>
+<a href="terms-conditions.html" class="text-white/80 hover:text-secondary transition-colors">Terms of Service</a>
+<span class="text-white/40">|</span>
+<a href="contact.html" class="text-white/80 hover:text-secondary transition-colors">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Mobile Bottom Navigation -->
+<div class="mobile-bottom-nav md:hidden">
+<div class="flex justify-around items-center py-2">
+<a href="index.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-home-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a href="vehicles.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-car-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Vehicles</span>
+</a>
+<a href="airporttransfers.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-flight-takeoff-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Transfers</span>
+</a>
+<a href="contact.html" class="mobile-nav-item flex flex-col items-center py-2 px-3 text-gray-600">
+<div class="nav-icon w-8 h-8 !rounded-full flex items-center justify-center mb-1">
+<i class="ri-phone-line text-lg"></i>
+</div>
+<span class="text-xs font-medium">Contact</span>
+</a>
+</div>
+</div>
+
+<!-- Chat Support Float Button -->
+<div class="chat-float">
+<button id="chat-toggle" class="bg-primary text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-blue-700 transition-all flex items-center justify-center relative animate-pulse">
+<i class="ri-message-3-fill ri-lg sm:ri-2x"></i>
+<div class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 !rounded-full flex items-center justify-center">
+<span class="text-xs text-white font-bold">1</span>
+</div>
+</button>
+</div>
+
+	<!-- WhatsApp Float Button -->
+	<div class="whatsapp-float">
+		<a href="https://wa.me/919000374764?text=Hi%20Parnika%20Cabs" target="_blank" rel="noopener"
+			class="bg-green-500 text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-green-600 transition-colors flex items-center justify-center inline-flex">
+			<i class="ri-whatsapp-fill ri-lg sm:ri-2x"></i>
+		</a>
+	</div>
+	<!-- Call Float Button -->
+	<div class="call-float">
+		<a href="tel:+919000374764"
+			class="bg-blue-600 text-white w-12 h-12 sm:w-14 sm:h-14 !rounded-full shadow-lg hover:bg-blue-700 transition-colors flex items-center justify-center inline-flex">
+			<i class="ri-phone-fill ri-lg sm:ri-2x"></i>
+		</a>
+	</div>
+
+<script id="mobile-menu-toggle">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+const mobileMenu = document.querySelector('.mobile-menu');
+const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+const updateActiveNavItem = () => {
+const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+mobileNavItems.forEach(item => {
+const href = item.getAttribute('href');
+if (href === currentPage) {
+item.classList.add('active');
+} else {
+item.classList.remove('active');
+}
+});
+};
+updateActiveNavItem();
+});
+</script>
+
+<script id="live-chat-support">
+document.addEventListener('DOMContentLoaded', function() {
+const chatToggle = document.getElementById('chat-toggle');
+const chatWidget = document.getElementById('chat-widget');
+const chatClose = document.getElementById('chat-close');
+const chatMessages = document.getElementById('chat-messages');
+const chatInput = document.getElementById('chat-input');
+const chatSend = document.getElementById('chat-send');
+
+const agentResponses = {
+'Book a transfer': 'Great! I can help you book an airport transfer. Which airport are you traveling to?',
+'Check prices': 'Our rates are: Hyderabad ₹2,100, Chennai ₹2,800, Bangalore ₹3,200. Which airport are you interested in?',
+'Contact info': 'You can reach us at +91 9000374764 or email parnikacabs.com@gmail.com. We\'re available 24/7!',
+'default': 'Thank you for your message! Our team will assist you shortly. You can also call us at +91 9000374764 for immediate help.'
+};
+
+chatToggle.addEventListener('click', function() {
+chatWidget.classList.add('active');
+chatToggle.style.display = 'none';
+});
+
+chatClose.addEventListener('click', function() {
+chatWidget.classList.remove('active');
+chatToggle.style.display = 'flex';
+});
+
+const addMessage = (content, isUser = false) => {
+const messageDiv = document.createElement('div');
+messageDiv.className = `message ${isUser ? 'user' : 'agent'}`;
+if (isUser) {
+messageDiv.innerHTML = `<div class="message-bubble">${content}</div>`;
+} else {
+messageDiv.innerHTML = `
+<img src="https://readdy.ai/api/search-image?query=professional%20indian%20customer%20service%20representative%20smiling%20woman%20in%20headset&width=64&height=64&seq=agent001&orientation=squarish"
+alt="Agent" class="agent-avatar">
+<div class="message-bubble">${content}</div>`;
+}
+chatMessages.appendChild(messageDiv);
+chatMessages.scrollTop = chatMessages.scrollHeight;
+};
+
+const getAgentResponse = (userMessage) => {
+const message = userMessage.toLowerCase();
+if (message.includes('book') && message.includes('transfer')) return agentResponses['Book a transfer'];
+if (message.includes('price') || message.includes('rate') || message.includes('cost')) return agentResponses['Check prices'];
+if (message.includes('contact') || message.includes('phone')) return agentResponses['Contact info'];
+return agentResponses['default'];
+};
+
+const sendMessage = (content) => {
+if (content.trim()) {
+addMessage(content, true);
+chatInput.value = '';
+setTimeout(() => {
+const response = getAgentResponse(content);
+addMessage(response);
+}, 1500);
+}
+};
+
+chatSend.addEventListener('click', function() {
+sendMessage(chatInput.value);
+});
+
+chatInput.addEventListener('keypress', function(e) {
+if (e.key === 'Enter') {
+sendMessage(chatInput.value);
+}
+});
+});
+</script>
+
+</body>
+</html>
